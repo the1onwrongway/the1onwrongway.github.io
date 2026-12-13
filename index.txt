@@ -1,0 +1,33 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3m1ey3ae31zl2.js"
+3:"/_next/static/chunks/24zu3gca46fwd.js"
+4:"/_next/static/chunks/2dfygbxxgz8co.js"
+5:"/_next/static/chunks/10dkmjpd_b6-z.js"
+6:I[2971,["$2","$3","$4","$5"],"Header"]
+7:I[39756,["$2","$3","$4","$5"],"default"]
+8:I[37457,["$2","$3","$4","$5"],"default"]
+9:"/_next/static/chunks/1mb7ls2dg6ve5.js"
+a:I[29306,["$2","$3","$4","$5","$9"],"default"]
+b:I[91563,["$2","$3","$4","$5"],"Motion"]
+d:I[47257,["$2","$3","$4","$5"],"ClientPageRoot"]
+e:"/_next/static/chunks/0lgy1zqo9v831.js"
+f:I[52683,["$2","$3","$4","$5","$e"],"default"]
+12:I[97367,["$2","$3","$4","$5"],"OutletBoundary"]
+13:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$2","$3","$4","$5"],"$15"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3","$4","$5"],"$18"]
+1b:I[68027,["$2","$3","$4","$5"],"default",1]
+:HL["/_next/static/chunks/3ms1qdkp5mor3.css","style"]
+:HL["/_next/static/media/237858b39a32779d-s.p.2cyn07wtgehh0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/4a0b7dd978568ff2-s.p.3fofz6dws3mg0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/9a321a2c78eff0b5-s.p.1bkzbscqrt8rl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+c:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$Ld",null,{"Component":"$f","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@10","$@11"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/0lgy1zqo9v831.js","async":true,"nonce":"$undefined"}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":false,"v":null}}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3ms1qdkp5mor3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3m1ey3ae31zl2.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/24zu3gca46fwd.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/2dfygbxxgz8co.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/10dkmjpd_b6-z.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"Pj5weW_variable SFwLZq_variable YP9MLq_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion')"}}]}],["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main","children":"Skip to content"}],["$","div",null,{"id":"gl","aria-hidden":"true"}],["$","div",null,{"id":"curtain","aria-hidden":"true","children":["$","div",null,{"className":"curtain__panel"}]}],["$","div",null,{"id":"cursor","aria-hidden":"true","children":["$","span",null,{"data-cursor-label":true}]}],["$","div",null,{"id":"loader","role":"status","aria-label":"Loading","children":[["$","div",null,{"className":"loader__inner","children":[["$","span",null,{"className":"loader__name","data-loader-out":true,"children":"MILAN GABRIEL"}],["$","span",null,{"className":"loader__count","data-loader-out":true,"data-loader-count":true,"children":"OFFSET 0x000000"}]]}],["$","div",null,{"className":"loader__bar","data-loader-bar":true}]]}],["$","$L6",null,{}],["$","main",null,{"id":"main","tabIndex":-1,"children":["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$La",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"name\":\"Milan Gabriel\",\"jobTitle\":\"Data Infrastructure Architect\",\"url\":\"https://the1onwrongway.github.io\",\"email\":\"mailto:contact@milangabriel.com\"}"}}],["$","$Lb",null,{}]]}]]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":"$L17"}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":"$L1a"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3ms1qdkp5mor3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"vEyc2ca_VkwwFKw3FNGB8"}
+10:{}
+11:"$c:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0A0A0A"}]]
+1c:I[27201,["$2","$3","$4","$5"],"IconMark"]
+14:null
+1a:[["$","title","0",{"children":"Milan Gabriel | Data Infrastructure Architect"}],["$","meta","1",{"name":"description","content":"Architecting distributed data backbones — real-time streams, massive-scale batch, and the teams that run them."}],["$","link","2",{"rel":"canonical","href":"https://the1onwrongway.github.io"}],["$","meta","3",{"property":"og:title","content":"Milan Gabriel | Data Infrastructure Architect"}],["$","meta","4",{"property":"og:description","content":"Architecting distributed data backbones — real-time streams, massive-scale batch, and the teams that run them."}],["$","meta","5",{"property":"og:site_name","content":"Milan Gabriel"}],["$","meta","6",{"property":"og:image","content":"https://the1onwrongway.github.io/og.png"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","9",{"name":"twitter:title","content":"Milan Gabriel | Data Infrastructure Architect"}],["$","meta","10",{"name":"twitter:description","content":"Architecting distributed data backbones — real-time streams, massive-scale batch, and the teams that run them."}],["$","meta","11",{"name":"twitter:image","content":"https://the1onwrongway.github.io/og.png"}],["$","link","12",{"rel":"icon","href":"/icon.svg?icon.0pllhvbhtxb-c.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1c","13",{}]]
