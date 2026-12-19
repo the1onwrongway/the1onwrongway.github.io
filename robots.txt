@@ -1,4 +1,0 @@
-User-Agent: *
-Allow: /
-
-Sitemap: https://the1onwrongway.github.io/sitemap.xml

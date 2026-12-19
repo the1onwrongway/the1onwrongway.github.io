@@ -1,8 +1,0 @@
-:HL["/_next/static/chunks/3ms1qdkp5mor3.css","style"]
-:HL["/_next/static/media/237858b39a32779d-s.p.2cyn07wtgehh0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/4a0b7dd978568ff2-s.p.3fofz6dws3mg0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/9a321a2c78eff0b5-s.p.1bkzbscqrt8rl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-3:[["children",{"s":"__PAGE__","h":160}]]
-2:[["children",{"s":{"n":"slug","t":"d","k":"retail-forecasting","s":[]},"h":131168,"c":"$Q3"}]]
-1:[["children",{"s":"work","h":262240,"c":"$Q2"}]]
-0:{"b":"vEyc2ca_VkwwFKw3FNGB8","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
